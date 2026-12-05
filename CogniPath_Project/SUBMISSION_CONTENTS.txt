@@ -1,0 +1,11 @@
+COGNIPATH - AI311 FINAL PROJECT SUBMISSION
+
+Submission contents:
+1. CogniPath_Project: complete runnable application, source code, dataset, knowledge base, tests, experiments, architecture diagram, visualizations, and README.
+2. CogniPath_Technical_Report.docx: technical project report.
+3. CogniPath_Final_Presentation.pptx: project presentation.
+
+Validation status:
+Application implemented and included.
+Ten valid test cases and one invalid-input case passed.
+Experimental comparison generated and included in results/performance.json.

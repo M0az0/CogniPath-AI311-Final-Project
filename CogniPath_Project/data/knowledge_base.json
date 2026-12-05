@@ -1,0 +1,11 @@
+{
+  "prerequisites": {
+    "Vectors": [],
+    "Logic": [],
+    "Rules": ["Logic"],
+    "Search": ["Rules"],
+    "Bayes": ["Vectors"],
+    "Learning": ["Vectors", "Bayes"]
+  },
+  "topics": ["Vectors", "Logic", "Rules", "Search", "Bayes", "Learning"]
+}

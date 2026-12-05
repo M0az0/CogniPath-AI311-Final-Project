@@ -1,0 +1,8 @@
+Project Name:
+CogniPath - Cognitive AI Study Coach
+
+Project Description:
+CogniPath is a simple interactive study-planning application for AI311 students. It receives a learner profile and target topic, then estimates study risk, applies clear rules, finds prerequisite topics, retrieves similar learner cases, and recommends a short study plan. The system explains its result instead of showing a prediction only.
+
+Application Area:
+Educational support and personalized study planning.

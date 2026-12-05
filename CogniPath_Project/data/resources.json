@@ -1,0 +1,8 @@
+[
+  {"id":"R1","topic":"Vectors","text":"Review dot products, norms, and cosine similarity. Solve three worked examples.","vector":[1,0,0,0,0,0]},
+  {"id":"R2","topic":"Logic","text":"Build a truth table, then explain why each rule fires.","vector":[0,1,0,0,0,0]},
+  {"id":"R3","topic":"Rules","text":"Trace forward chaining one inference at a time using facts and rules.","vector":[0,0,1,0,0,0]},
+  {"id":"R4","topic":"Search","text":"Draw the state graph and compare BFS frontier growth with DFS.","vector":[0,0,0,1,0,0]},
+  {"id":"R5","topic":"Bayes","text":"Calculate prior, likelihood, evidence, and posterior for one diagnosis example.","vector":[0,0,0,0,1,0]},
+  {"id":"R6","topic":"Learning","text":"Practice a gradient step: prediction, error, weight update, then decision boundary.","vector":[0,0,0,0,0,1]}
+]

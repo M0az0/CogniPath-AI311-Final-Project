@@ -1,0 +1,8 @@
+Project Name:
+CogniPath - Cognitive AI Study Coach
+
+Project Description:
+CogniPath is an integrated Cognitive AI system that helps students create personalized and explainable study plans. The system accepts learner evidence such as mastery level, attendance, available study time, assessment deadline, prerequisite status, and target topic. It combines rule-based reasoning, Bayesian belief updating, breadth-first search, similarity-based case retrieval, attention-style memory retrieval, and a logistic regression model trained from scratch. The system produces a risk estimate, an ordered prerequisite study path, relevant learning resources, similar learner cases, and a transparent explanation of how each decision was made.
+
+Application Area:
+Educational support, personalized study planning, explainable learning analytics.

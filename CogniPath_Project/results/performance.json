@@ -1,0 +1,41 @@
+{
+  "dataset": "20 educational learner records; fixed reproducible evaluation",
+  "logistic_from_scratch": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        13
+      ]
+    ]
+  },
+  "rule_baseline": {
+    "accuracy": 0.85,
+    "precision": 1.0,
+    "recall": 0.769,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        3,
+        10
+      ]
+    ]
+  },
+  "model_weights": [
+    -1.1340373346874193,
+    1.1814077533689298,
+    3.5942378314242514,
+    6.378764267111076,
+    2.253902482248398
+  ],
+  "bias": -5.3673415931544985
+}
